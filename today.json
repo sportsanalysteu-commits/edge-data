@@ -1,26 +1,19 @@
 {
- "updated": "2026-12-23T11:57:08Z",
+ "updated": "2026-12-23T17:57:58Z",
  "matches": [
-  {
-   "sport": "basketball",
-   "league": "Basketball Euroleague",
-   "home": "Dubai Basketball",
-   "away": "Panathinaikos",
-   "start": "2026-12-23T16:00:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "Basketball Euroleague",
-   "home": "Žalgiris",
-   "away": "Valencia Basket",
-   "start": "2026-12-23T18:00:00Z"
-  },
   {
    "sport": "basketball",
    "league": "NCAAB",
    "home": "Wagner Seahawks",
    "away": "NJIT Highlanders",
    "start": "2026-12-23T18:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Žalgiris",
+   "away": "Valencia Basket",
+   "start": "2026-12-23T18:02:00Z"
   },
   {
    "sport": "basketball",
