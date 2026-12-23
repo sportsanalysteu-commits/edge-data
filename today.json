@@ -1,103 +1,208 @@
 {
- "updated": "2026-12-22T17:57:45Z",
+ "updated": "2026-12-23T06:01:57Z",
  "matches": [
   {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "New York Rangers",
-   "away": "New Jersey Devils",
-   "start": "2026-12-23T00:07:00Z"
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Dubai Basketball",
+   "away": "Panathinaikos",
+   "start": "2026-12-23T16:00:00Z"
   },
   {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "New York Islanders",
-   "away": "Boston Bruins",
-   "start": "2026-12-23T00:08:00Z"
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Žalgiris",
+   "away": "Valencia Basket",
+   "start": "2026-12-23T18:00:00Z"
   },
   {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Detroit Red Wings",
-   "away": "Toronto Maple Leafs",
-   "start": "2026-12-23T00:09:00Z"
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Wagner Seahawks",
+   "away": "NJIT Highlanders",
+   "start": "2026-12-23T18:00:00Z"
   },
   {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Pittsburgh Penguins",
-   "away": "Buffalo Sabres",
-   "start": "2026-12-23T00:10:00Z"
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "KK Crvena zvezda",
+   "away": "Saski Baskonia",
+   "start": "2026-12-23T19:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Robert Morris Colonials",
+   "away": "Ohio Bobcats",
+   "start": "2026-12-23T19:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Maccabi Tel Aviv",
+   "away": "Anadolu Efes",
+   "start": "2026-12-23T19:05:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Pallacanestro Olimpia Milano",
+   "away": "Paris Basketball",
+   "start": "2026-12-23T19:30:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "UConn Huskies",
+   "away": "Georgetown Hoyas",
+   "start": "2026-12-23T20:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "New Mexico Lobos",
+   "away": "Boise State Broncos",
+   "start": "2026-12-23T20:30:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Butler Bulldogs",
+   "away": "Marquette Golden Eagles",
+   "start": "2026-12-23T23:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Oregon St Beavers",
+   "away": "Santa Clara Broncos",
+   "start": "2026-12-23T23:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Dayton Flyers",
+   "away": "SE Louisiana Lions",
+   "start": "2026-12-24T00:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Atlanta Hawks",
+   "away": "Detroit Pistons",
+   "start": "2026-12-24T00:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Orlando Magic",
+   "away": "Charlotte Hornets",
+   "start": "2026-12-24T00:10:00Z"
   },
   {
    "sport": "basketball",
    "league": "NBA",
    "home": "Washington Wizards",
+   "away": "Cleveland Cavaliers",
+   "start": "2026-12-24T00:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Boston Celtics",
+   "away": "Portland Trail Blazers",
+   "start": "2026-12-24T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Brooklyn Nets",
+   "away": "San Antonio Spurs",
+   "start": "2026-12-24T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Miami Heat",
+   "away": "Chicago Bulls",
+   "start": "2026-12-24T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Philadelphia 76ers",
+   "away": "Houston Rockets",
+   "start": "2026-12-24T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "New York Knicks",
+   "away": "Utah Jazz",
+   "start": "2026-12-24T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Arizona St Sun Devils",
+   "away": "Idaho Vandals",
+   "start": "2026-12-24T01:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Seton Hall Pirates",
+   "away": "St. John's Red Storm",
+   "start": "2026-12-24T01:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Memphis Grizzlies",
    "away": "Toronto Raptors",
-   "start": "2026-12-23T00:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Columbus Blue Jackets",
-   "away": "Montréal Canadiens",
-   "start": "2026-12-23T00:11:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Tampa Bay Lightning",
-   "away": "St Louis Blues",
-   "start": "2026-12-23T00:12:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Minnesota Wild",
-   "away": "Los Angeles Kings",
-   "start": "2026-12-23T01:08:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Nashville Predators",
-   "away": "Winnipeg Jets",
-   "start": "2026-12-23T01:09:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Dallas Stars",
-   "away": "Calgary Flames",
-   "start": "2026-12-23T01:10:00Z"
+   "start": "2026-12-24T01:10:00Z"
   },
   {
    "sport": "basketball",
    "league": "NBA",
-   "home": "Oklahoma City Thunder",
-   "away": "Detroit Pistons",
-   "start": "2026-12-23T01:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Anaheim Ducks",
-   "away": "Vegas Golden Knights",
-   "start": "2026-12-23T02:39:20Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Seattle Kraken",
-   "away": "San Jose Sharks",
-   "start": "2026-12-23T02:40:00Z"
+   "home": "Milwaukee Bucks",
+   "away": "Minnesota Timberwolves",
+   "start": "2026-12-24T01:10:00Z"
   },
   {
    "sport": "basketball",
    "league": "NBA",
-   "home": "Golden State Warriors",
+   "home": "New Orleans Pelicans",
+   "away": "Oklahoma City Thunder",
+   "start": "2026-12-24T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Phoenix Suns",
+   "away": "Indiana Pacers",
+   "start": "2026-12-24T02:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Sacramento Kings",
    "away": "Dallas Mavericks",
-   "start": "2026-12-23T03:40:00Z"
+   "start": "2026-12-24T03:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Los Angeles Lakers",
+   "away": "Denver Nuggets",
+   "start": "2026-12-24T03:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Los Angeles Clippers",
+   "away": "Golden State Warriors",
+   "start": "2026-12-24T03:40:00Z"
   }
  ]
 }
