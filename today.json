@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:58:20Z",
+ "updated": "2026-12-24T17:56:09Z",
  "matches": [
   {
    "sport": "basketball",
@@ -7,6 +7,20 @@
    "home": "New York Knicks",
    "away": "San Antonio Spurs",
    "start": "2026-12-25T17:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "start": "2026-12-25T19:30:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "start": "2026-12-25T22:00:00Z"
   }
  ]
 }
