@@ -1,4 +1,12 @@
 {
- "updated": "2026-12-24T06:04:04Z",
- "matches": []
+ "updated": "2026-12-24T11:58:20Z",
+ "matches": [
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "start": "2026-12-25T17:00:00Z"
+  }
+ ]
 }
