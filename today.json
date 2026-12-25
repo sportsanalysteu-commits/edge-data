@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:07:27Z",
+ "updated": "2026-12-25T11:55:01Z",
  "matches": [
   {
    "sport": "basketball",
@@ -35,6 +35,48 @@
    "home": "Golden State Warriors",
    "away": "Denver Nuggets",
    "start": "2026-12-26T03:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "start": "2026-12-26T12:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Tottenham Hotspur",
+   "away": "Bournemouth",
+   "start": "2026-12-26T15:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "start": "2026-12-26T15:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Fulham",
+   "away": "Brighton and Hove Albion",
+   "start": "2026-12-26T15:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Everton",
+   "away": "Sunderland",
+   "start": "2026-12-26T15:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "start": "2026-12-26T17:30:00Z"
   }
  ]
 }
