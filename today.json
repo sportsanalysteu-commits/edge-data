@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-25T11:55:01Z",
+ "updated": "2026-12-25T17:51:35Z",
  "matches": [
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "New York Knicks",
-   "away": "San Antonio Spurs",
-   "start": "2026-12-25T17:00:00Z"
-  },
   {
    "sport": "basketball",
    "league": "NBA",
@@ -77,6 +70,20 @@
    "home": "Hull City",
    "away": "Liverpool",
    "start": "2026-12-26T17:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "start": "2026-12-26T20:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Florida Panthers",
+   "away": "Tampa Bay Lightning",
+   "start": "2026-12-26T23:00:00Z"
   }
  ]
 }
