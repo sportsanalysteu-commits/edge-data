@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-26T11:48:46Z",
+ "updated": "2026-12-26T17:47:28Z",
  "matches": [
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "start": "2026-12-26T12:30:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Tottenham Hotspur",
-   "away": "Bournemouth",
-   "start": "2026-12-26T15:00:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Ipswich Town",
-   "away": "Brentford",
-   "start": "2026-12-26T15:00:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Fulham",
-   "away": "Brighton and Hove Albion",
-   "start": "2026-12-26T15:00:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Everton",
-   "away": "Sunderland",
-   "start": "2026-12-26T15:00:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Hull City",
-   "away": "Liverpool",
-   "start": "2026-12-26T17:30:00Z"
-  },
   {
    "sport": "basketball",
    "league": "NBA",
@@ -203,6 +161,34 @@
    "home": "Manchester United",
    "away": "Nottingham Forest",
    "start": "2026-12-27T16:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "start": "2026-12-27T19:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
+   "start": "2026-12-27T20:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "St Louis Blues",
+   "away": "New York Rangers",
+   "start": "2026-12-27T22:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "start": "2026-12-27T23:10:00Z"
   }
  ]
 }
