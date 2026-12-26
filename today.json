@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-25T17:51:35Z",
+ "updated": "2026-12-26T05:56:11Z",
  "matches": [
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Boston Celtics",
-   "away": "Miami Heat",
-   "start": "2026-12-25T19:30:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Los Angeles Lakers",
-   "away": "Philadelphia 76ers",
-   "start": "2026-12-25T22:00:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
-   "start": "2026-12-26T01:00:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Golden State Warriors",
-   "away": "Denver Nuggets",
-   "start": "2026-12-26T03:30:00Z"
-  },
   {
    "sport": "football",
    "league": "EPL",
@@ -72,6 +44,13 @@
    "start": "2026-12-26T17:30:00Z"
   },
   {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Washington Wizards",
+   "away": "Portland Trail Blazers",
+   "start": "2026-12-26T18:10:00Z"
+  },
+  {
    "sport": "football",
    "league": "EPL",
    "home": "Newcastle United",
@@ -79,11 +58,130 @@
    "start": "2026-12-26T20:00:00Z"
   },
   {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "start": "2026-12-26T20:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "start": "2026-12-26T22:10:00Z"
+  },
+  {
    "sport": "hockey",
    "league": "NHL",
    "home": "Florida Panthers",
    "away": "Tampa Bay Lightning",
    "start": "2026-12-26T23:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "start": "2026-12-26T23:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Boston Bruins",
+   "away": "New York Islanders",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Buffalo Sabres",
+   "away": "New Jersey Devils",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Carolina Hurricanes",
+   "away": "Pittsburgh Penguins",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Nashville Predators",
+   "away": "Detroit Red Wings",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Minnesota Wild",
+   "away": "Winnipeg Jets",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Montréal Canadiens",
+   "away": "Toronto Maple Leafs",
+   "start": "2026-12-27T00:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "start": "2026-12-27T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Washington Capitals",
+   "away": "Columbus Blue Jackets",
+   "start": "2026-12-27T01:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Chicago Bulls",
+   "away": "Detroit Pistons",
+   "start": "2026-12-27T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Dallas Mavericks",
+   "away": "Phoenix Suns",
+   "start": "2026-12-27T01:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Calgary Flames",
+   "away": "Vancouver Canucks",
+   "start": "2026-12-27T03:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Los Angeles Kings",
+   "away": "Utah Mammoth",
+   "start": "2026-12-27T03:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "San Jose Sharks",
+   "away": "Vegas Golden Knights",
+   "start": "2026-12-27T03:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Los Angeles Clippers",
+   "away": "Memphis Grizzlies",
+   "start": "2026-12-27T03:40:00Z"
   }
  ]
 }
