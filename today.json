@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-27T11:52:32Z",
+ "updated": "2026-12-27T17:48:05Z",
  "matches": [
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Coventry City",
-   "away": "Chelsea",
-   "start": "2026-12-27T14:00:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "Primeira Liga - Portugal",
-   "home": "Santa Clara",
-   "away": "CF Estrela",
-   "start": "2026-12-27T15:30:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Manchester United",
-   "away": "Nottingham Forest",
-   "start": "2026-12-27T16:30:00Z"
-  },
   {
    "sport": "football",
    "league": "EPL",
@@ -161,6 +140,41 @@
    "home": "Los Angeles Lakers",
    "away": "Memphis Grizzlies",
    "start": "2026-12-28T02:10:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Primeira Liga - Portugal",
+   "home": "CS Maritimo",
+   "away": "Braga",
+   "start": "2026-12-28T18:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Primeira Liga - Portugal",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "start": "2026-12-28T18:45:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Minnesota Wild",
+   "away": "Vegas Golden Knights",
+   "start": "2026-12-28T19:10:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Primeira Liga - Portugal",
+   "home": "FC Porto",
+   "away": "Nacional",
+   "start": "2026-12-28T20:45:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Old Dominion Monarchs",
+   "away": "Charleston Southern Buccaneers",
+   "start": "2026-12-28T22:00:00Z"
   }
  ]
 }
