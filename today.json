@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:16:55Z",
+ "updated": "2026-12-28T12:01:25Z",
  "matches": [
   {
    "sport": "football",
@@ -175,6 +175,20 @@
    "home": "Denver Nuggets",
    "away": "Minnesota Timberwolves",
    "start": "2026-12-29T03:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NCAAB",
+   "home": "Clemson Tigers",
+   "away": "Virginia Cavaliers",
+   "start": "2026-12-29T17:00:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "Basketball Euroleague",
+   "home": "Fenerbahce SK",
+   "away": "Panathinaikos",
+   "start": "2026-12-29T17:45:00Z"
   }
  ]
 }
