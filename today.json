@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:56:14Z",
+ "updated": "2026-12-30T17:57:23Z",
  "matches": [
   {
    "sport": "football",
@@ -126,6 +126,48 @@
    "home": "Golden State Warriors",
    "away": "Houston Rockets",
    "start": "2026-12-31T03:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Detroit Red Wings",
+   "away": "Carolina Hurricanes",
+   "start": "2026-12-31T19:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Columbus Blue Jackets",
+   "away": "Washington Capitals",
+   "start": "2026-12-31T19:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Tampa Bay Lightning",
+   "away": "Montréal Canadiens",
+   "start": "2026-12-31T19:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Ottawa Senators",
+   "away": "Pittsburgh Penguins",
+   "start": "2026-12-31T19:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Vegas Golden Knights",
+   "away": "St Louis Blues",
+   "start": "2026-12-31T20:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Utah Mammoth",
+   "away": "Colorado Avalanche",
+   "start": "2026-12-31T23:10:00Z"
   }
  ]
 }
