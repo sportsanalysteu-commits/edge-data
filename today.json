@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:56:52Z",
+ "updated": "2026-12-31T17:57:36Z",
  "matches": [
   {
    "sport": "basketball",
@@ -119,6 +119,48 @@
    "home": "Phoenix Suns",
    "away": "New York Knicks",
    "start": "2027-01-01T02:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Nashville Predators",
+   "away": "Florida Panthers",
+   "start": "2027-01-01T19:10:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Leeds United",
+   "away": "Everton",
+   "start": "2027-01-01T20:00:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Chicago Blackhawks",
+   "away": "Boston Bruins",
+   "start": "2027-01-01T20:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Anaheim Ducks",
+   "away": "New Jersey Devils",
+   "start": "2027-01-01T21:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
+   "start": "2027-01-01T21:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Pittsburgh Penguins",
+   "away": "Minnesota Wild",
+   "start": "2027-01-01T23:10:00Z"
   }
  ]
 }
