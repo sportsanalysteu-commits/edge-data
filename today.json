@@ -1,125 +1,6 @@
 {
- "updated": "2026-12-31T17:57:36Z",
+ "updated": "2027-01-01T06:12:02Z",
  "matches": [
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Charlotte Hornets",
-   "away": "San Antonio Spurs",
-   "start": "2026-12-31T18:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Detroit Red Wings",
-   "away": "Carolina Hurricanes",
-   "start": "2026-12-31T19:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Columbus Blue Jackets",
-   "away": "Washington Capitals",
-   "start": "2026-12-31T19:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Tampa Bay Lightning",
-   "away": "Montréal Canadiens",
-   "start": "2026-12-31T19:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Ottawa Senators",
-   "away": "Pittsburgh Penguins",
-   "start": "2026-12-31T19:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Vegas Golden Knights",
-   "away": "St Louis Blues",
-   "start": "2026-12-31T20:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Atlanta Hawks",
-   "away": "Milwaukee Bucks",
-   "start": "2026-12-31T20:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Cleveland Cavaliers",
-   "away": "Los Angeles Clippers",
-   "start": "2026-12-31T20:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Indiana Pacers",
-   "away": "Orlando Magic",
-   "start": "2026-12-31T20:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Minnesota Timberwolves",
-   "away": "Denver Nuggets",
-   "start": "2026-12-31T21:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Utah Mammoth",
-   "away": "Colorado Avalanche",
-   "start": "2026-12-31T23:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Sacramento Kings",
-   "away": "Brooklyn Nets",
-   "start": "2026-12-31T23:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Calgary Flames",
-   "away": "Winnipeg Jets",
-   "start": "2027-01-01T01:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "New Orleans Pelicans",
-   "away": "Los Angeles Lakers",
-   "start": "2027-01-01T01:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Oklahoma City Thunder",
-   "away": "Miami Heat",
-   "start": "2027-01-01T01:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Dallas Stars",
-   "away": "New York Rangers",
-   "start": "2027-01-01T02:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Phoenix Suns",
-   "away": "New York Knicks",
-   "start": "2027-01-01T02:10:00Z"
-  },
   {
    "sport": "hockey",
    "league": "NHL",
@@ -156,11 +37,60 @@
    "start": "2027-01-01T21:10:00Z"
   },
   {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "start": "2027-01-01T22:10:00Z"
+  },
+  {
    "sport": "hockey",
    "league": "NHL",
    "home": "Pittsburgh Penguins",
    "away": "Minnesota Wild",
    "start": "2027-01-01T23:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "start": "2027-01-02T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Toronto Raptors",
+   "away": "Los Angeles Clippers",
+   "start": "2027-01-02T00:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers",
+   "start": "2027-01-02T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Houston Rockets",
+   "away": "Dallas Mavericks",
+   "start": "2027-01-02T01:40:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Utah Jazz",
+   "away": "Boston Celtics",
+   "start": "2027-01-02T02:40:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Serie A - Italy",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "start": "2027-01-02T11:30:00Z"
   }
  ]
 }
