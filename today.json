@@ -1,13 +1,6 @@
 {
- "updated": "2027-01-02T05:56:58Z",
+ "updated": "2027-01-02T11:48:25Z",
  "matches": [
-  {
-   "sport": "football",
-   "league": "Serie A - Italy",
-   "home": "Cagliari",
-   "away": "Genoa",
-   "start": "2027-01-02T11:30:00Z"
-  },
   {
    "sport": "football",
    "league": "EPL",
@@ -322,6 +315,90 @@
    "home": "Inter Milan",
    "away": "Sassuolo",
    "start": "2027-01-03T11:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "La Liga - Spain",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "start": "2027-01-03T13:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "start": "2027-01-03T14:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Serie A - Italy",
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "start": "2027-01-03T14:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Serie A - Italy",
+   "home": "Como",
+   "away": "Lecce",
+   "start": "2027-01-03T14:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Ligue 1 - France",
+   "home": "Le Mans FC",
+   "away": "Lyon",
+   "start": "2027-01-03T14:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "La Liga - Spain",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "start": "2027-01-03T15:15:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Ligue 1 - France",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "start": "2027-01-03T16:15:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Ligue 1 - France",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "start": "2027-01-03T16:15:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "EPL",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "start": "2027-01-03T16:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Serie A - Italy",
+   "home": "Parma",
+   "away": "Napoli",
+   "start": "2027-01-03T17:00:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "La Liga - Spain",
+   "home": "Real Racing Club de Santander",
+   "away": "Athletic Bilbao",
+   "start": "2027-01-03T17:30:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "La Liga - Spain",
+   "home": "Málaga",
+   "away": "Elche CF",
+   "start": "2027-01-03T17:30:00Z"
   }
  ]
 }
