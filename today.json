@@ -1,90 +1,6 @@
 {
- "updated": "2027-01-01T17:50:09Z",
+ "updated": "2027-01-02T05:56:58Z",
  "matches": [
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Nashville Predators",
-   "away": "Florida Panthers",
-   "start": "2027-01-01T19:10:00Z"
-  },
-  {
-   "sport": "football",
-   "league": "EPL",
-   "home": "Leeds United",
-   "away": "Everton",
-   "start": "2027-01-01T20:00:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Chicago Blackhawks",
-   "away": "Boston Bruins",
-   "start": "2027-01-01T20:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Anaheim Ducks",
-   "away": "New Jersey Devils",
-   "start": "2027-01-01T21:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "San Jose Sharks",
-   "away": "Philadelphia Flyers",
-   "start": "2027-01-01T21:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Washington Wizards",
-   "away": "San Antonio Spurs",
-   "start": "2027-01-01T22:10:00Z"
-  },
-  {
-   "sport": "hockey",
-   "league": "NHL",
-   "home": "Pittsburgh Penguins",
-   "away": "Minnesota Wild",
-   "start": "2027-01-01T23:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Detroit Pistons",
-   "away": "Orlando Magic",
-   "start": "2027-01-02T00:40:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Toronto Raptors",
-   "away": "Los Angeles Clippers",
-   "start": "2027-01-02T00:40:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Milwaukee Bucks",
-   "away": "Philadelphia 76ers",
-   "start": "2027-01-02T01:10:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Houston Rockets",
-   "away": "Dallas Mavericks",
-   "start": "2027-01-02T01:40:00Z"
-  },
-  {
-   "sport": "basketball",
-   "league": "NBA",
-   "home": "Utah Jazz",
-   "away": "Boston Celtics",
-   "start": "2027-01-02T02:40:00Z"
-  },
   {
    "sport": "football",
    "league": "Serie A - Italy",
@@ -198,6 +114,13 @@
    "start": "2027-01-02T18:10:00Z"
   },
   {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Charlotte Hornets",
+   "away": "Cleveland Cavaliers",
+   "start": "2027-01-02T18:10:00Z"
+  },
+  {
    "sport": "football",
    "league": "Serie A - Italy",
    "home": "Monza",
@@ -245,6 +168,160 @@
    "home": "Detroit Red Wings",
    "away": "Edmonton Oilers",
    "start": "2027-01-02T20:30:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Denver Nuggets",
+   "away": "New York Knicks",
+   "start": "2027-01-02T22:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Columbus Blue Jackets",
+   "away": "Boston Bruins",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Tampa Bay Lightning",
+   "away": "Buffalo Sabres",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Winnipeg Jets",
+   "away": "Calgary Flames",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Carolina Hurricanes",
+   "away": "Nashville Predators",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Minnesota Wild",
+   "away": "St Louis Blues",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Washington Capitals",
+   "away": "Ottawa Senators",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "San Jose Sharks",
+   "away": "Toronto Maple Leafs",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Indiana Pacers",
+   "away": "Minnesota Timberwolves",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "New Orleans Pelicans",
+   "away": "Miami Heat",
+   "start": "2027-01-03T00:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Atlanta Hawks",
+   "away": "Dallas Mavericks",
+   "start": "2027-01-03T00:40:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Dallas Stars",
+   "away": "Chicago Blackhawks",
+   "start": "2027-01-03T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Chicago Bulls",
+   "away": "Los Angeles Lakers",
+   "start": "2027-01-03T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Oklahoma City Thunder",
+   "away": "Utah Jazz",
+   "start": "2027-01-03T01:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Golden State Warriors",
+   "away": "Brooklyn Nets",
+   "start": "2027-01-03T01:40:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Los Angeles Kings",
+   "away": "New Jersey Devils",
+   "start": "2027-01-03T02:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Phoenix Suns",
+   "away": "Sacramento Kings",
+   "start": "2027-01-03T02:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Vegas Golden Knights",
+   "away": "Colorado Avalanche",
+   "start": "2027-01-03T03:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Seattle Kraken",
+   "away": "New York Islanders",
+   "start": "2027-01-03T03:10:00Z"
+  },
+  {
+   "sport": "hockey",
+   "league": "NHL",
+   "home": "Utah Mammoth",
+   "away": "Vancouver Canucks",
+   "start": "2027-01-03T03:10:00Z"
+  },
+  {
+   "sport": "basketball",
+   "league": "NBA",
+   "home": "Portland Trail Blazers",
+   "away": "Boston Celtics",
+   "start": "2027-01-03T03:10:00Z"
+  },
+  {
+   "sport": "football",
+   "league": "Serie A - Italy",
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "start": "2027-01-03T11:30:00Z"
   }
  ]
 }
